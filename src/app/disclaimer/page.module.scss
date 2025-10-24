@@ -1,0 +1,30 @@
+.container {
+  min-height: 100vh;
+  background-color: var(--background-color);
+  color: var(--text-color);
+
+  &::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 88px;
+    background-image: url("/gradient-bg-bottom.svg"), linear-gradient(to top, transparent 70px, var(--panel-bg) 70px);
+    background-size: max(100%, 1440px), contain;
+    background-repeat: no-repeat, no-repeat;
+    background-position: bottom;
+    z-index: 0;
+    pointer-events: none;
+  }
+}
+
+.main {
+  min-height: calc(100vh - 231px);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  padding-top: 100px; // Account for fixed navbar
+  padding-bottom: 100px;
+}

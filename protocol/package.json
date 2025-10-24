@@ -1,0 +1,36 @@
+{
+  "name": "minerf-contracts",
+  "version": "1.0.0",
+  "description": "MinerF Smart Contracts",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy:bnbtestnet": "hardhat run scripts/deploy.js --network bnbtestnet",
+    "deploy:bnbmainnet": "hardhat run scripts/deploy.js --network bnbmainnet",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network mainnet",
+    "update-facility:bnbtestnet": "hardhat run scripts/update-facility.js --network bnbtestnet",
+    "setup:bnbmainnet": "hardhat run scripts/setup.js --network bnbmainnet",
+    "setup:bnbtestnet": "hardhat run scripts/setup.js --network bnbtestnet",
+    "deploy:beranet": "hardhat run scripts/deploy.js --network bera_net",
+    "update-facility:beranet": "hardhat run scripts/update-facility.js --network bera_net",
+    "get-authority": "hardhat run scripts/get-authority.js --network bnbtestnet",
+    "setup:beranet": "hardhat run scripts/setup.js --network bera_net",
+    "transfer-ownership": "hardhat run scripts/transfer-ownership.js --network bnbtestnet",
+    "authority-owner": "hardhat run scripts/get-authority-owner.js --network bnbtestnet",
+    "update-claim-lock": "hardhat run scripts/update-claim-lock-time.js --network bnbtestnet"
+
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.1",
+    "@uniswap/v2-core": "^1.0.1",
+    "@uniswap/v2-periphery": "^1.1.0-beta.0",
+    "solady": "^0.1.18"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "hardhat-gas-reporter": "^1.0.8",
+    "solidity-coverage": "^0.8.0"
+  }
+}

@@ -1,0 +1,380 @@
+.container {
+  min-height: 100vh;
+  background-color: var(--background-color);
+  color: var(--text-color);
+
+  &::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 88px;
+    background-image: url("/gradient-bg-bottom.svg"), linear-gradient(to top, transparent 70px, var(--panel-bg) 70px);
+    background-size: max(100%, 1440px), contain;
+    background-repeat: no-repeat, no-repeat;
+    background-position: bottom;
+    z-index: 0;
+    pointer-events: none;
+  }
+}
+
+.main {
+  padding-top: 80px; // Account for fixed navbar
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(41, 35, 89, 0.00) 83.11%, #292359 100%);
+  
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('/game/grid.png');
+    background-size: 350px 300px;
+    background-repeat: repeat;
+    opacity: 0.8;
+    z-index: 0;
+    pointer-events: none;
+  }
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  
+  h1 {
+    font-family: "8BIT WONDER";
+    font-size: 49px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 64px;
+    text-transform: uppercase;
+    text-shadow: 0px 6px 0px var(--primary-color);
+    text-align: center;
+  }
+  
+  p {
+    text-align: center; 
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px;
+  }
+}
+
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.gradientBgContainer {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  position: relative;
+  width: 100%;
+  
+  .gradientBgTop {
+    margin-bottom: -1px;
+    width: 100%;
+    height: auto;
+  }
+  
+  .gradientBgBottom {
+    margin-top: -1px;
+    width: 100%;
+    height: auto;
+  }
+  
+  &:last-of-type {
+    margin-bottom: -1px;
+    
+    .gradientBgBottom {
+      margin-bottom: -1px;
+    }
+  }
+}
+
+.backgroundSection {
+  background: var(--panel-bg);
+  position: relative;
+  
+  .section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 32px;
+    
+    &:not(:last-child) {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+  }
+}
+
+.section {
+  padding: 60px 0;
+  
+  &:not(:last-child) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+.sectionContent {
+  h2 {
+    font-family: "8BIT WONDER";
+    font-size: 25px;
+    line-height: 28px;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    text-align: center;
+    color: var(--text-color);
+  }
+  
+  p {
+    max-width: 800px;
+    font-size: 20px;
+    line-height: 24px;
+    color: var(--text-color);
+    margin-bottom: 24px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 48px;
+}
+
+.feature {
+  display: flex;
+  height: 280px;
+  min-width: 250px;
+  padding: 32px 16px;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  background: var(--modal-bg);
+  text-align: center;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.featureIcon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.feature h3 {
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  color: var(--accent-color);
+}
+
+.feature p {
+  font-size: 16px;
+  line-height: 20px;
+  color: var(--text-color);
+  text-align: center;
+  margin: 0;
+}
+
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.benefit {
+  padding: 24px 20px;
+  background: var(--panel-bg);
+  border-radius: 2px;
+  
+  h3 {
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    color: var(--text-color);
+  }
+  
+  p {
+    font-size: 16px;
+    line-height: 20px;
+    color: var(--text-color);
+    margin: 0;
+    text-align: left;
+  }
+}
+
+.ctaSection {
+  background: var(--panel-bg);
+  border-radius: 2px;
+  margin: 48px 0;
+  padding: 48px 40px;
+  text-align: center;
+}
+
+.ctaContent {
+  h2 {
+    font-family: "8BIT WONDER";
+    font-size: 25px;
+    line-height: 28px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    color: var(--text-color);
+  }
+  
+  p {
+    font-size: 20px;
+    line-height: 24px;
+    color: var(--text-color);
+    margin-bottom: 32px;
+  }
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+// Responsive Design
+@media (max-width: 1024px) {
+  .heroContent h1 {
+    font-size: 35px;
+    line-height: 45px;
+  }
+  
+  .sectionContent h2 {
+    font-size: 22px;
+    line-height: 26px;
+  }
+  
+  .content {
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 300px;
+    padding: 60px 16px 40px;
+  }
+  
+  .content {
+    padding: 0 16px;
+  }
+  
+  .backgroundSection {
+    .section {
+      padding: 60px 16px;
+    }
+  }
+  
+  .heroContent h1 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  
+  .heroContent p {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  
+  .sectionContent h2 {
+    font-size: 20px;
+    line-height: 24px;
+  }
+  
+  .sectionContent p {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  
+  .features {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 32px;
+  }
+  
+  .feature {
+    height: auto;
+    min-height: 200px;
+    padding: 24px 16px;
+  }
+  
+  .benefits {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 32px;
+  }
+  
+  .benefit {
+    padding: 20px 16px;
+  }
+  
+  .ctaSection {
+    padding: 32px 20px;
+    margin: 32px 0;
+  }
+  
+  .ctaContent h2 {
+    font-size: 20px;
+    line-height: 24px;
+  }
+  
+  .ctaContent p {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  
+  .ctaButtons {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroContent h1 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+  
+  .feature {
+    padding: 20px 12px;
+  }
+  
+  .featureIcon {
+    font-size: 2.5rem;
+  }
+} 

@@ -1,0 +1,44 @@
+[
+  {
+    "inputs": [
+      {"type": "address", "name": "spender"},
+      {"type": "uint256", "name": "amount"}
+    ],
+    "name": "approve",
+    "outputs": [{"type": "bool", "name": ""}],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [{"type": "address", "name": "account"}],
+    "name": "balanceOf",
+    "outputs": [{"type": "uint256", "name": ""}],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {"type": "address", "name": "from"},
+      {"type": "address", "name": "to"},
+      {"type": "uint256", "name": "amount"}
+    ],
+    "name": "transferFrom",
+    "outputs": [{"type": "bool", "name": ""}],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [{"type": "uint256", "name": "amount"}],
+    "name": "burn",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [{"type": "address", "name": "to"}, {"type": "uint256", "name": "amount"}],
+    "name": "mint",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+] 

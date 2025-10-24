@@ -1,0 +1,186 @@
+.content {
+    h2 {
+        color: var(--accent-color);
+        font-family: "8BIT WONDER";
+        text-align: center;
+        font-size: 25px;
+        line-height: 28px;
+        margin-bottom: 16px;
+    }
+
+    p {
+        text-align: center;
+        margin: 12px 0;
+        color: var(--text-secondary);
+    }
+}
+
+.container {
+    display: flex;
+    height: 352px;
+    align-items: flex-start;
+    gap: 8px;
+    align-self: stretch;
+    @media (max-width: 768px) {
+        flex-direction: column;
+        height: auto;
+    }
+}
+
+.minersList {
+    display: flex;
+    padding: 12px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    flex: 1 0 0;
+    align-self: stretch;
+    overflow-y: auto;
+    flex: 1 0 0;
+    background: var(--background-color);
+    // scroll bar
+    scrollbar-width: thin;
+    scrollbar-color: #948FB2 var(--modal-bg);
+    &::-webkit-scrollbar {
+        width: 8px;
+    }
+    
+}
+
+.minerButton {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    align-self: stretch;
+    background: transparent;
+    border: 2px solid transparent;
+    color: var(--text-color);
+    font-size: 20px;
+    line-height: 24px;
+
+    &.selected {
+        border: 2px solid var(--text-color);
+    }
+    &:hover {
+        border: 2px solid var(--text-color);
+    }
+    &.disabled {
+        opacity: 0.5;
+        pointer-events: none;
+    }
+}
+.minerDetails {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    flex: 1 0 0;
+    @media (max-width: 768px) {
+        width: 100%;
+    }
+}
+
+.minerImage {
+    width: 57px;
+    height: 57px;
+    object-fit: contain;
+    img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+    }
+}
+
+.selectedMinerTitle {
+    align-self: stretch;
+    text-align: center;
+    font-size: 25px;
+    line-height: 28px;
+}
+
+.selectedMinerImage {
+    display: flex;
+    padding: 16px 24px;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+    background: var(--background-color);
+    height: 168px;
+    img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+    }
+}
+
+.selectedMinerInfoInner {
+    background: var(--background-color);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    align-self: stretch;
+
+    list-style-type: none;
+    margin: 0;
+
+    li {
+        font-size: 16px;
+        line-height: 20px;
+        position: relative;
+        padding-left: 12px;
+
+        &:before {
+            content: "›";
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+        }
+    }
+}
+
+.buttonGroup {
+    margin-top: 24px;
+}
+
+.error {
+    border: 2px solid var(--error-color);
+    color: var(--error-color)!important;
+    background: var(--background-color);
+    padding: 12px;
+    margin: 16px 0;
+    font-size: 16px;
+    overflow: auto;
+    max-height: 100px;
+}
+
+.tabContainer {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 16px;
+    background: var(--background-color);
+    padding: 4px;
+}
+
+.tab {
+    flex: 1;
+    padding: 8px 16px;
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    &:hover {
+        color: var(--text-color);
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    &.active {
+        background: var(--accent-color);
+        color: var(--background-color);
+    }
+}

@@ -1,0 +1,33 @@
+.walletContainer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.connectedWallet {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.address {
+  color: var(--primary-color);
+  font-size: 14px;
+  padding: 4px;
+  border: 1px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+  .walletContainer {
+    padding: 8px;
+  }
+
+  .connectedWallet {
+    gap: 8px;
+  }
+
+  .address {
+    font-size: 12px;
+    padding: 4px;
+  }
+}

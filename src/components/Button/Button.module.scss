@@ -1,0 +1,71 @@
+.button {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    box-shadow: 0px 4px #FFC74E, 0px -4px #FFC74E, 4px 0px #FFC74E, -4px 0px #FFC74E, 4px 8px #B27A01, 8px 4px #B27A01;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    a {
+        text-decoration: none;
+    }
+    button {
+        cursor: pointer;
+        min-width: 200px;
+        display: flex;
+        padding: 8px 24px;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        background: var(--Warning, #FFC74E);
+        border: none;
+        color: var(--background-color);
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 24px; /* 120% */
+        font-family: inherit;
+        &:disabled {
+            cursor: not-allowed;
+        }
+    }
+    &:hover {
+        transform: translate(-1px, -1px);
+    }
+    
+}
+.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    &:hover {
+        transform: none;
+    }
+}
+.secondary {
+    box-shadow: 0px 4px #974DFF, 0px -4px #974DFF, 4px 0px #974DFF, -4px 0px #974DFF, 4px 8px #C379FF, 8px 4px #C379FF;
+    button {
+        background: var(--primary-color);
+        color: var(--text-color);
+    }
+}
+.fullWidth {
+    width: 100%;
+    button, a {
+        width: 100%;
+    }
+}
+.cancel {
+    box-shadow: 0px 4px var(--error-color), 0px -4px var(--error-color), 4px 0px var(--error-color), -4px 0px var(--error-color), 4px 8px #bc304b, 8px 4px #bc304b;
+    button {
+        background: var(--error-color);
+        color: var(--text-color);
+    }
+}
+
+.small {
+    button {
+        min-width: 0;
+        padding: 4px 16px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+}

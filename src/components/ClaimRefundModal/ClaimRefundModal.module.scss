@@ -1,0 +1,61 @@
+.content {
+  h2 {
+    color: var(--accent-color);
+    font-family: "8BIT WONDER";
+    text-align: center;
+    font-size: 25px;
+    line-height: 28px;
+    margin-bottom: 16px;
+  }
+
+  p {
+      text-align: center;
+      margin: 12px 0;
+      color: var(--text-secondary);
+  }
+}
+
+.rewardsSummary {
+  margin-top: 48px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  &.total {
+    font-size: 16px;
+    font-weight: bold;
+  }
+}
+
+.label {
+  color: #ccc;
+}
+
+.value {
+  font-weight: 600;
+
+  &.positive {
+    color: var(--success-color);
+  }
+
+  &.negative {
+    color: var(--error-color);
+  }
+
+  &.zero {
+    color: var(--text-secondary);
+  }
+}
+
+.divider {
+  height: 1px;
+  background-color: var(--panel-bg);
+  margin: 8px 0;
+}

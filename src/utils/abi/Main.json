@@ -1,0 +1,63 @@
+[
+  {
+    "inputs": [],
+    "name": "totalHashrate",
+    "outputs": [{"type": "uint256", "name": ""}],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [{"type": "address", "name": "player"}],
+    "name": "playerHashrate",
+    "outputs": [{"type": "uint256", "name": ""}],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [{"type": "address", "name": "player"}],
+    "name": "pendingRewards",
+    "outputs": [{"type": "uint256", "name": ""}],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [{"type": "address", "name": "owner"}],
+    "name": "ownerToFacility",
+    "outputs": [
+      {"type": "uint256", "name": "facilityIndex"},
+      {"type": "uint256", "name": "maxMiners"},
+      {"type": "uint256", "name": "totalPowerOutput"},
+      {"type": "uint256", "name": "currPowerOutput"},
+      {"type": "uint256", "name": "currMiners"},
+      {"type": "uint256", "name": "x"},
+      {"type": "uint256", "name": "y"}
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "claimRewards",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {"type": "uint256", "name": "minerIndex"},
+      {"type": "uint256", "name": "x"},
+      {"type": "uint256", "name": "y"}
+    ],
+    "name": "buyMiner",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "buyNewFacility",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+] 

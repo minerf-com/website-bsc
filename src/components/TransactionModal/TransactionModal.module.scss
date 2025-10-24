@@ -1,0 +1,54 @@
+.content {
+  text-align: center;
+
+  h2 {
+    margin: 0 0 24px;
+    font-size: 25px;
+    color: var(--accent-color);
+    font-family: '8BIT WONDER';
+  }
+
+  h3 {
+    margin: 16px 0 12px;
+    font-size: 20px;
+    color: var(--text-color);
+  }
+}
+
+.statusContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 0;
+}
+
+.description {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.error {
+  margin: 0;
+  color: var(--error-color);
+  border: 2px solid var(--error-color);
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 12px;
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: auto;
+}
+
+.successIcon,
+.errorIcon {
+  font-size: 48px;
+  margin: 8px 0;
+}
+
+.txLink {
+  color: var(--text-color);
+}

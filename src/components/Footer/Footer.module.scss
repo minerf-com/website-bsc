@@ -1,0 +1,56 @@
+.footer {
+  background: var(--dark, #0E0E28);
+  margin-top: -1px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  
+  .iconGroup {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    width: 32px;
+    height: 32px;
+  }
+  
+  p {
+    max-width: 824px;
+    font-size: 12px;
+    line-height: 16px;
+    margin: 0 auto;
+    margin-top: 16px;
+  }
+}
+
+.footerLinks {
+  // Additional styling for footer links container if needed
+}
+
+.copyright {
+  font-size: 20px;
+  line-height: 24px;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    .iconGroup {
+      gap: 12px;
+    }
+  }
+  
+  .copyright {
+    font-size: 16px;
+    line-height: 20px;
+  }
+} 
